@@ -1,6 +1,6 @@
 # Telco customer churn prediction
 
-Course project for CS475 Data Mining at MSA University, by Adham Ahmed and Saifeldin Mohammad.
+Course project for CS475 Data Mining at MSA University, by Adham Ahmed
 
 A telecom company loses money every time a customer cancels. This project predicts which customers are about to leave, using only data the company already has, so it can reach them early with an offer.
 
