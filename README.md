@@ -60,7 +60,7 @@ Run them in this order, since each one reads files the previous one writes:
 4. `Phase3_Evaluation.ipynb`: cross-validation, tuning, cost-sensitive score and learning curve
 5. `Phase3_ScratchDecisionTree.ipynb`: our own decision tree and its comparison with the other models
 
-They were run on Google Colab. The first cell mounts Google Drive and finds the CSV there; to run locally, skip that cell and put the CSV next to the notebooks.
+They were run on Google Colab. The first code cell mounts Google Drive and finds the CSV there; to run locally, skip that cell and put the CSV next to the notebooks.
 
 Requirements: Python 3, pandas, numpy, scikit-learn, matplotlib.
 
